@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="350" viewBox="0 0 1600 350" role="img" aria-labelledby="title desc">
+<title id="title">嘉靖.skill — 云在青天水在瓶。</title>
+<desc id="desc">Original editorial artwork for Ic3Ma0 / Parallax. Geometric illustration, not an application screenshot.</desc>
+<defs><clipPath id="moon"><circle cx="1270" cy="178" r="131"/></clipPath></defs>
+<rect width="1600" height="350" rx="6" fill="#192B35"/>
+<text x="72" y="68" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="500" fill="#ACC2C4" letter-spacing="3">03 / PERSPECTIVE EXPERIMENT</text>
+<text x="67" y="196" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="108" font-weight="500" fill="#F3F1E9" >嘉靖</text>
+<text x="308" y="193" font-family="Georgia, Times New Roman, serif" font-size="92" font-weight="400" fill="#F3F1E9" font-style="italic">.skill</text>
+<text x="74" y="283" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="400" fill="#ACC2C4" >云在青天水在瓶。</text>
+<circle cx="1270" cy="178" r="131" fill="#E6E4CF"/>
+<g clip-path="url(#moon)" fill="none" stroke="#192B35">
+<path d="M1100 105C1160 73 1200 137 1270 105S1360 88 1450 98 M1100 132C1160 100 1200 164 1270 132S1360 115 1450 125 M1100 159C1160 127 1200 191 1270 159S1360 142 1450 152" stroke-width="1.7"/>
+<path d="M1245 168V211C1245 231 1200 240 1200 274V319H1340V274C1340 240 1295 231 1295 211V168Z" fill="#192B35"/>
+<path d="M1240 169H1300" stroke-width="7"/>
+<path d="M1190 274C1220 266 1270 286 1347 273 M1190 292C1220 284 1270 304 1347 291" stroke="#ACC2C4" stroke-width="1.5"/>
+</g>
+<rect x="1453" y="79" width="53" height="92" rx="3" fill="#C9694C"/>
+<text x="1479" y="113" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#F7E5CA" text-anchor="middle">观</text>
+<text x="1479" y="148" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="400" fill="#F7E5CA" text-anchor="middle">局</text>
+
+</svg>

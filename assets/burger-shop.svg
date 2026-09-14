@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">Burger Shop — 从第一份汉堡，到自己的一家店。</title>
+<desc id="desc">Original editorial artwork for Ic3Ma0 / Parallax. Geometric illustration, not an application screenshot.</desc>
+<rect width="1600" height="440" rx="6" fill="#DFEAA9"/>
+<text x="72" y="75" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="26" font-weight="600" fill="#192B35" letter-spacing="3">01 / GAME IN PROGRESS</text>
+<text x="68" y="214" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="106" font-weight="600" fill="#192B35" letter-spacing="-5">Burger Shop</text>
+<text x="74" y="292" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="34" font-weight="400" fill="#192B35" >从第一份汉堡，到自己的一家店。</text>
+<text x="74" y="389" font-family="Avenir Next, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="400" fill="#192B35" letter-spacing="3">UNITY  /  ANDROID</text>
+<g transform="translate(949 41)">
+<ellipse cx="274" cy="335" rx="259" ry="57" fill="#192B35" opacity=".09"/>
+<path d="M30 294L211 186L527 295L343 406Z" fill="#C5D590"/>
+<path d="M30 283L211 175L527 284L343 395Z" fill="#F6F2DB"/>
+<path d="M133 179L266 104L425 160V311L292 365L133 308Z" fill="#EAE5CC"/>
+<path d="M292 236L425 160V311L292 365Z" fill="#B4C1AC"/>
+<path d="M133 179L292 236V365L133 308Z" fill="#FCF9E9"/>
+<path d="M118 164L250 91L441 154L305 233Z" fill="#F4F1E4"/>
+<path d="M118 164L305 233V252L118 183Z" fill="#2755E8"/>
+<path d="M305 233L441 154V173L305 252Z" fill="#1537A4"/>
+<path d="M159 241L204 257V330L159 314Z" fill="#192B35"/>
+<path d="M168 251L195 261V303L168 293Z" fill="#95C4C7"/>
+<path d="M221 264L271 282V320L221 302Z" fill="#192B35"/>
+<path d="M227 271L265 285V311L227 297Z" fill="#9ECBCB"/>
+<path d="M322 257L401 212V273L322 317Z" fill="#192B35"/>
+<path d="M330 261L393 225V263L330 299Z" fill="#90B4B2"/>
+<path d="M116 198L299 264L278 290L98 226Z" fill="#F57253"/>
+<path d="M98 226L278 290V302L98 238Z" fill="#BF4837"/>
+<path d="M150 210L174 219L155 247L131 238Z M214 233L238 242L218 269L195 261Z" fill="#FFF8DC"/>
+<path d="M298 179V91" stroke="#192B35" stroke-width="8"/>
+<circle cx="298" cy="80" r="52" fill="#2755E8"/>
+<path d="M267 77A31 27 0 0 1 329 77Z" fill="#F7C85D"/>
+<path d="M269 84H327" stroke="#D97C3C" stroke-width="8" stroke-linecap="round"/>
+<path d="M268 92L281 88L294 94L309 89L327 94" fill="none" stroke="#DDECA1" stroke-width="7" stroke-linecap="round"/>
+<path d="M271 102H325" stroke="#F7C85D" stroke-width="11" stroke-linecap="round"/>
+<path d="M282 66L285 64 M299 60L302 62 M314 68L317 66" stroke="#FFF7D3" stroke-width="3" stroke-linecap="round"/>
+<path d="M58 283V319 M79 291V327" stroke="#192B35" stroke-width="6"/>
+<path d="M41 267L66 252L94 263L69 279Z" fill="#2755E8"/>
+<path d="M41 267V277L69 289L94 273V263L69 279Z" fill="#163FB7"/>
+</g>
+</svg>
