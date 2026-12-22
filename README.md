@@ -1,6 +1,13 @@
-## Miles李 / Ic3Ma0
+Hi, I'm **Miles Li**, an AI security researcher and independent developer.
 
-关注 AI 科技。试 AI 工具，做小产品，写下我的发现。  
-[个人网站](https://miles-li.com/) · [读文章](https://miles-li.com/writing.html) · [看作品](https://miles-li.com/work.html)
+I study how AI agents use tools and permissions. I also build software for my own routines, from tracking sets at the gym to managing coding sessions.
 
-![Ic3Ma0 的 GitHub 贡献图 · Space Shooter](./assets/space-shooter.gif)
+### Projects
+
+- **[My Gym](https://github.com/Ic3Ma0/My-Gym)** — Log sets, time rests, and track strength progress offline.
+- **Super-Codex** <sub>Private</sub> — Coordinate tasks across local Codex sessions and Git worktrees.
+- **[open-cloudflare](https://github.com/Ic3Ma0/open-cloudflare)** — Diagnose Cloudflare browser challenges on sites you manage.
+- **[open-safeline](https://github.com/Ic3Ma0/open-safeline)** — Distinguish SafeLine WAF challenge pages from application responses.
+- **[open-recaptcha](https://github.com/Ic3Ma0/open-recaptcha)** — Test reCAPTCHA v2 audio challenges in authorized labs.
+
+[Website](https://miles-li.com/) · [X](https://x.com/Ic3Ma0)
