@@ -11,3 +11,5 @@ I study how AI agents use tools and permissions. I also build software for my ow
 - **[open-recaptcha](https://github.com/Ic3Ma0/open-recaptcha)** — Test reCAPTCHA v2 audio challenges in authorized labs.
 
 [Website](https://miles-li.com/) · [X](https://x.com/Ic3Ma0)
+
+![Ic3Ma0’s GitHub contribution graph · Space Shooter](./assets/space-shooter.gif)
