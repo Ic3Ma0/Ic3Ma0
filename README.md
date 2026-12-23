@@ -2,7 +2,9 @@
 
 ### 项目
 
-- **[My Gym](https://github.com/Ic3Ma0/My-Gym)** — My 系列的第一款作品，专为记录力量训练而设计的健身 App。
+**My 系列** — 面向日常生活场景的 App，后续还会推出 My Book、My Music 等：
+
+- **[My Gym](https://github.com/Ic3Ma0/My-Gym)** — 专为记录力量训练设计的健身 App。
 
 **open 系列** — 针对各类知名 WAF / 验证码防护的自动化绕过工具：
 
